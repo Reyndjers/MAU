@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Очередь бафов</title>
+</head>
+<body>
+
+<h2>Сейчас баф получает:</h2>
+<h1 id="current">Загрузка...</h1>
+
+<button onclick="giveBuff()">Баф выдан</button>
+
+<h3>Очередь:</h3>
+<ul id="list"></ul>
+
+<h3>Добавить:</h3>
+<input id="name" placeholder="Имя">
+<input id="reason" placeholder="Причина">
+<button onclick="add()">Добавить</button>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
